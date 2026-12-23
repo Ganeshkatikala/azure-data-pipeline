@@ -1,0 +1,6 @@
+# Optional: only needed to actually load into Azure SQL Database.
+# pyodbc also requires Microsoft's "ODBC Driver 18 for SQL Server"
+# installed on the machine/container (see README, Azure section).
+# Not required for local SQLite runs or for the test suite.
+-r requirements.txt
+pyodbc==5.1.0
