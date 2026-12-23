@@ -1,0 +1,6 @@
+# Runtime dependencies (pinned for reproducibility).
+# pandas is the transform engine; SQLAlchemy is only used by the optional
+# Azure SQL load target and is imported lazily, so local SQLite runs and
+# the test suite work without any Azure setup.
+pandas==2.1.4
+SQLAlchemy==2.0.36
